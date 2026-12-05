@@ -1,0 +1,20 @@
+{
+  "name": "linq_python",
+  "package": "linq-python",
+  "version": "1.0.0",
+  "title": "مكتبة linq_python — مكتبة linq للغة APL للغة APL",
+  "description": "مكتبة linq للغة APL. كلمات عربية للغة APL تلف حزمة linq.",
+  "entry": "linq_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "linq-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "linq_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-linq_python"
+}
